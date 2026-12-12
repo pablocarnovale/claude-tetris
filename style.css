@@ -150,3 +150,15 @@ kbd {
 #restart-btn:hover {
   background: #9bbdff;
 }
+
+/* Bomb timer */
+@keyframes bomb-pulse {
+  0%, 100% { color: #ff5533; }
+  50%       { color: #ffaa00; }
+}
+
+.bomb-active {
+  animation: bomb-pulse 0.5s infinite;
+  font-size: 18px;
+  letter-spacing: 0;
+}
